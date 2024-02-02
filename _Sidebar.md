@@ -1,3 +1,3 @@
 - [Home](https://github.com/YuukiToriyama/japanese-address-parser/wiki)
-- フローチャート図
-  - [read_town()](https://github.com/YuukiToriyama/japanese-address-parser/wiki/read_town())
+- 処理概要
+  - [read_town()](https://github.com/YuukiToriyama/japanese-address-parser/wiki/read_town)
