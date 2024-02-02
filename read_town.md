@@ -1,3 +1,7 @@
+## japanese_address_parser::parser::read_town::read_town
+
+入力された文字列から町名を抽出します。
+
 ```mermaid
 ---
 title: read_town()
